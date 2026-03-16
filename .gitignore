@@ -1,0 +1,16 @@
+# Planning and AI
+.planning/
+.claude/
+CLAUDE.md
+
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.log
