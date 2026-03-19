@@ -214,6 +214,8 @@ Log in with the admin credentials you created in Step 4:
 - **Username:** `admin`
 - **Password:** (the password you chose)
 
+![osTicket admin login page](../screenshots/03-osticket-admin-login.png)
+
 You should see the osTicket admin dashboard.
 
 ![osTicket admin dashboard](../screenshots/03-osticket-admin-dashboard.png)
